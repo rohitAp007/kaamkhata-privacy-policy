@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#006b5e">
+  <meta name="description" content="Privacy policy for the KaamKhata business work and payment register.">
+  <title>Privacy Policy | KaamKhata</title>
+  <style>
+    :root { color-scheme: light; --ink:#17332d; --muted:#526b65; --brand:#006b5e; --paper:#f5f8f6; --line:#dce7e2; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { background:var(--brand); color:#fff; padding:40px 20px 36px; }
+    header div, main, footer { width:min(900px,100%); margin:auto; }
+    header p { margin:0 0 6px; opacity:.82; }
+    h1 { margin:0; font-size:clamp(2rem,6vw,3.2rem); line-height:1.15; }
+    main { padding:28px 20px 56px; }
+    .intro, section { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 24px; margin:0 0 16px; }
+    h2 { color:var(--brand); font-size:1.25rem; line-height:1.35; margin:0 0 8px; }
+    p { margin:8px 0; } ul { padding-left:24px; margin:8px 0; }
+    a { color:var(--brand); text-underline-offset:3px; }
+    .updated { color:var(--muted); font-size:.95rem; }
+    footer { color:var(--muted); padding:0 20px 32px; font-size:.9rem; }
+    @media (max-width:520px) { header { padding:32px 20px; } main { padding:18px 12px 40px; } .intro, section { padding:18px; border-radius:14px; } }
+  </style>
+</head>
+<body>
+  <header><div>
+    <p>कामखाता · KaamKhata</p>
+    <h1>Privacy Policy</h1>
+  </div></header>
+  <main>
+    <div class="intro">
+      <p>This policy explains how KaamKhata handles information when you use the app to keep business, customer, work and payment records.</p>
+      <p class="updated">Last updated: 25 December 2026</p>
+    </div>
+    <section>
+      <h2>Information you enter</h2>
+      <p>KaamKhata uses Firebase Authentication for account sign-in. The current app supports an email address and password. It does not send your password to the KaamKhata application server.</p>
+      <p>When you use the register, you may enter your business name; customer names and optional phone numbers; work titles, descriptions, dates and notes; agreed amounts; payments; materials and their costs; and follow-up details. These records are associated with your signed-in business account.</p>
+    </section>
+    <section>
+      <h2>Voice and AI features</h2>
+      <p>If you choose voice entry, Android's speech recognition service processes your speech and returns text. Availability and processing may depend on your device and its speech service. You can instead type the description.</p>
+      <p>The app keeps an unfinished transcript locally on your device so you can resume it. If you request an AI draft, the transcript is sent over the network to the KaamKhata extraction function and then to Google's Gemini API to prepare a structured draft. The draft is shown for your review. It is not saved as a business record until you confirm it. Do not dictate information you do not want processed by these services.</p>
+    </section>
+    <section>
+      <h2>Where information is stored and shared</h2>
+      <p>Account credentials are handled by Firebase Authentication. Confirmed business records are stored in the Firebase project configured for your app build, using Cloud Firestore. The pilot and production builds can use different Firebase projects.</p>
+      <p>KaamKhata does not send a customer update automatically. When you choose Share, the app prepares a message and opens Android's share sheet. The destination app and recipient you select receive the message.</p>
+    </section>
+    <section>
+      <h2>Diagnostics</h2>
+      <p>Some builds can enable Firebase Analytics and Crashlytics. In those builds, the app sends fixed feature event names and technical error codes or stack traces. It does not intentionally attach customer names, phone numbers, job descriptions or payment amounts to those reports. Collection is controlled by the build configuration.</p>
+    </section>
+    <section>
+      <h2>How information is used</h2>
+      <p>Information is used to authenticate you, organize your business register, calculate work and payment summaries, display follow-ups, prepare reviewed voice drafts, and operate or diagnose the app features you choose.</p>
+    </section>
+    <section>
+      <h2>Retention and your choices</h2>
+      <p>Cloud records remain in the configured Firebase project until they are removed by the project administrator or the project is otherwise managed. The app currently has no complete self-service account and business-data deletion flow. Removing the app does not by itself delete cloud records. Unfinished voice text may remain on the device until it is cleared in the app or the app's local data is removed.</p>
+      <p>For a copy, correction or deletion request, contact the app publisher using the support contact provided with the app distribution. Do not include passwords or customer financial details in a support request. A request may need account verification before it can be handled.</p>
+    </section>
+    <section>
+      <h2>Security and children</h2>
+      <p>Access to cloud records is governed by Firebase Authentication and the Firestore security rules deployed for the configured project. Keep your account credentials private and use the app only with customer information you are authorized to record. KaamKhata is a business record tool and is not designed for children.</p>
+    </section>
+    <section>
+      <h2>Changes and contact</h2>
+      <p>This policy may be updated when the app's features or data handling change. The current version will be published at this page. For privacy questions or requests, use the publisher support contact supplied by the store or organization that distributed KaamKhata.</p>
+    </section>
+  </main>
+  <footer>KaamKhata · Privacy information for the mobile application</footer>
+</body>
+</html>
